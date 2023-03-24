@@ -1,1 +1,3 @@
-Welcome to the Chocolatey wiki!
+# Chocolatey PowerShell module
+
+Welcome to the Chocolatey PowerShell Module wiki!
