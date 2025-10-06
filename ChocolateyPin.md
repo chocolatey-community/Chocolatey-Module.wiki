@@ -1,12 +1,10 @@
-# ChocolateyPin
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Ensure** | Write | Ensure | Indicate whether the Chocolatey Pin should be enabled or disabled for this package. | |
-| **Name** | Key | string | | |
-| **Version** | Write | string | Version of the Package to pin. | |
+| **Name** | Key | System.String | | |
+| **Ensure** | Write | Ensure | Indicate whether the Chocolatey Pin should be enabled or disabled for this package. | `Absent`, `Present` |
+| **Version** | Write | System.String | Version of the Package to pin. | |
 | **Reasons** | Read | ChocolateyReason[] | | |
 
 ## Description
@@ -77,3 +75,4 @@ configuration Example
     }
 }
 ```
+

@@ -1,16 +1,15 @@
-# ChocolateyPackage
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Ensure** | Required | Ensure | | |
-| **Name** | Key | String | The name of the ChocolateyPackage to set in the desired state. | |
-| **Version** | Write | String | The version of the package to install. If not set, it will only ensure the package is present/absent. If set to latest, it will always make sure the latest version available on the source is the one installed. If set to a version it will try to compare and make sure the installed version is greater or equal than the one desired. | |
-| **ChocolateyOptions** | Write | hashtable | Chocolatey parameters as per the Install or Update chocolateyPackage commands. | |
-| **Credential** | Write | PSCredential | | |
-| **UpdateOnly** | Read | bool | Only update the package if present. When absent do not attempt to install. | |
+| **Name** | Key | System.String | The name of the ChocolateyPackage to set in the desired state. | |
+| **Ensure** | Required | Ensure | | `Absent`, `Present` |
+| **ChocolateyOptions** | Write | System.Collections.Hashtable | Chocolatey parameters as per the Install or Update chocolateyPackage commands. | |
+| **Credential** | Write | System.Management.Automation.PSCredential | | |
+| **Source** | Write | System.String | | |
+| **Version** | Write | System.String | The version of the package to install. If not set, it will only ensure the package is present/absent. If set to latest, it will always make sure the latest version available on the source is the one installed. If set to a version it will try to compare and make sure the installed version is greater or equal than the one desired. | |
 | **Reasons** | Read | ChocolateyReason[] | Reason for compliance or non-compliance returned by the Get method. | |
+| **UpdateOnly** | Read | System.Boolean | Only update the package if present. When absent do not attempt to install. | |
 
 ## Description
 
@@ -84,3 +83,4 @@ configuration Example
     }
 }
 ```
+

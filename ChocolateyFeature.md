@@ -1,11 +1,9 @@
-# ChocolateyFeature
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Ensure** | Write | Ensure | Indicate whether the Chocolatey feature should be enabled or disabled on the system. | |
-| **Name** | Key | string | Name - the name of the feature. | |
+| **Name** | Key | System.String | Name - the name of the feature. | |
+| **Ensure** | Write | Ensure | Indicate whether the Chocolatey feature should be enabled or disabled on the system. | `Absent`, `Present` |
 | **Reasons** | Read | ChocolateyReason[] | | |
 
 ## Description
@@ -36,3 +34,4 @@ configuration Example {
     }
 }
 ```
+

@@ -1,12 +1,10 @@
-# ChocolateySetting
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Ensure** | Write | Ensure | Indicate whether the Chocolatey Setting should be enabled or disabled on the system. | |
-| **Name** | Key | string | Name - the name of the Setting. | |
-| **Value** | Write | string | Value - the value of the Setting, if ensure is set to present. When Ensure is absent, the setting's value is cleared. | |
+| **Name** | Key | System.String | Name - the name of the Setting. | |
+| **Ensure** | Write | Ensure | Indicate whether the Chocolatey Setting should be enabled or disabled on the system. | `Absent`, `Present` |
+| **Value** | Write | System.String | Value - the value of the Setting, if ensure is set to present. When Ensure is absent, the setting's value is cleared. | |
 | **Reasons** | Read | ChocolateyReason[] | | |
 
 ## Description
@@ -36,3 +34,4 @@ configuration Example
     }
 }
 ```
+
