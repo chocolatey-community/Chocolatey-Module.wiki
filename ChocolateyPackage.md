@@ -8,6 +8,7 @@
 | **Credential** | Write | System.Management.Automation.PSCredential | | |
 | **Source** | Write | System.String | | |
 | **Version** | Write | System.String | The version of the package to install. If not set, it will only ensure the package is present/absent. If set to latest, it will always make sure the latest version available on the source is the one installed. If set to a version it will try to compare and make sure the installed version is greater or equal than the one desired. | |
+| **_name** | Read | System.String | | |
 | **Reasons** | Read | ChocolateyReason[] | Reason for compliance or non-compliance returned by the Get method. | |
 | **UpdateOnly** | Read | System.Boolean | Only update the package if present. When absent do not attempt to install. | |
 
