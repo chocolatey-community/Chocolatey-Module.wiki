@@ -1,4 +1,4 @@
-# Chocolatey Module
+# chocolatey Module
  
 - [ChocolateyFeature](ChocolateyFeature)
 - [ChocolateyPackage](ChocolateyPackage)
