@@ -4,7 +4,7 @@ Updates the Chocolatey package to the latest version.
 ## SYNTAX
 
 ```
-Update-ChocolateyPackage [-Name] <String[]> [-Version] <String> [[-Source] <Object>]
+Update-ChocolateyPackage [-Name] <String[]> [[-Version] <String>] [[-Source] <Object>]
  [[-Credential] <PSCredential>] [-Force] [[-CacheLocation] <String>] [-NoProgress] [-AcceptLicense]
  [[-Timeout] <Int32>] [-x86] [[-InstallArguments] <String>] [[-InstallArgumentsSensitive] <String>]
  [[-PackageParameters] <String>] [[-PackageParametersSensitive] <String>] [-OverrideArguments] [-NotSilent]
@@ -519,7 +519,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: True (ByPropertyName)
