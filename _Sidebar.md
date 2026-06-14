@@ -27,6 +27,7 @@
 - [Register ChocolateySource](Register-ChocolateySource)
 - [Remove ChocolateyLicense](Remove-ChocolateyLicense)
 - [Remove ChocolateyPin](Remove-ChocolateyPin)
+- [Save ChocolateyPackage](Save-ChocolateyPackage)
 - [Set ChocolateySetting](Set-ChocolateySetting)
 - [Test ChocolateyFeature](Test-ChocolateyFeature)
 - [Test ChocolateyInstall](Test-ChocolateyInstall)
