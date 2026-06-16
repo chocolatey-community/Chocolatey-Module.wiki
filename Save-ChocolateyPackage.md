@@ -41,6 +41,9 @@ switches, and package internalization.
 Licensed-only parameters throw when
 no Chocolatey license file is installed.
 
+Throws a terminating error when the choco output indicates that one or more
+packages were not downloaded (output contains `not downloaded`).
+
 ## EXAMPLES
 
 ### EXAMPLE 1
