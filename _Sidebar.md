@@ -25,6 +25,7 @@
 - [Install ChocolateyLicense](Install-ChocolateyLicense)
 - [Install ChocolateyPackage](Install-ChocolateyPackage)
 - [Install ChocolateySoftware](Install-ChocolateySoftware)
+- [Publish ChocolateyPackage](Publish-ChocolateyPackage)
 - [Register ChocolateySource](Register-ChocolateySource)
 - [Remove ChocolateyLicense](Remove-ChocolateyLicense)
 - [Remove ChocolateyPin](Remove-ChocolateyPin)
